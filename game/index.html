@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbitworks: Slingshot Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="dot"></span> ORBITWORKS <em>Slingshot Lab</em></div>
+    <div class="stats">
+      <span id="statBodies">Bodies 0</span>
+      <span id="statFps">FPS 60</span>
+      <span id="statMode">Tool: Tether</span>
+    </div>
+    <div class="top-actions">
+      <button id="btnPause" type="button">Pause</button>
+      <button id="btnReset" type="button">Reset</button>
+      <button id="btnSound" type="button">Sound: On</button>
+    </div>
+  </header>
+  <div id="toolbar" role="toolbar" aria-label="Tools">
+    <button class="tool active" data-tool="tether" type="button"><b>1</b> Tether</button>
+    <button class="tool" data-tool="planet" type="button"><b>2</b> Planet</button>
+    <button class="tool" data-tool="rocket" type="button"><b>3</b> Rocket</button>
+    <button class="tool" data-tool="asteroid" type="button"><b>4</b> Asteroid</button>
+    <button class="tool" data-tool="well" type="button"><b>5</b> Well</button>
+    <button class="tool" data-tool="grab" type="button"><b>6</b> Grab</button>
+    <button class="tool" data-tool="erase" type="button"><b>7</b> Erase</button>
+  </div>
+  <div id="sidepanel">
+    <div class="panel-title">Presets</div>
+    <button class="preset" data-preset="orbital" type="button">Orbital System</button>
+    <button class="preset" data-preset="range" type="button">Slingshot Range</button>
+    <button class="preset" data-preset="debris" type="button">Debris Field</button>
+    <button class="preset" data-preset="station" type="button">Space Station</button>
+    <div class="panel-title">Challenges</div>
+    <button class="challenge" data-challenge="ace" type="button">Slingshot Ace</button>
+    <button class="challenge" data-challenge="truss" type="button">Truss Master</button>
+    <button class="challenge" data-challenge="demo" type="button">Demolition</button>
+    <div id="challengeInfo">Pick a challenge or build freely. Tether two bodies, slingshot a rocket past planets, and watch gravity work.</div>
+    <div id="progressWrap"><div id="progressBar"></div></div>
+    <div id="progressText">Progress: —</div>
+  </div>
+  <canvas id="stage" width="1280" height="800"></canvas>
+  <div id="banner" class="hidden"></div>
+  <div id="bigTitle" class="hidden">ORBITWORKS<br><span>SLINGSHOT LAB</span></div>
+  <footer id="hint">Keys 1–7 switch tools · Drag with Rocket to aim · Space pauses · Wells toggle on click</footer>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
